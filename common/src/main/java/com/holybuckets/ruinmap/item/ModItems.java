@@ -3,6 +3,7 @@ package com.holybuckets.ruinmap.item;
 
 import com.holybuckets.ruinmap.Constants;
 import com.holybuckets.foundation.core.Rarity;
+import com.holybuckets.foundation.item.FoundationCreativeTab;
 import net.blay09.mods.balm.api.DeferredObject;
 import net.blay09.mods.balm.api.item.BalmItems;
 import net.minecraft.resources.ResourceLocation;
@@ -29,9 +30,8 @@ public class ModItems {
                 id(mapName(rarity)),
                 RUINMAP_TAB));
         }
-        FoundationCreativeTab.register(Constants.MOD_ID, Constants.MOD_NUM, () -> new Item[]{{
+        FoundationCreativeTab.register(Constants.MOD_ID, Constants.MOD_NUM, () -> new Item[]{
             ruinMaps.get(Rarity.COMMON).get(),
-            ruinMaps.get(Rarity.UNCOMMON).get(),
             ruinMaps.get(Rarity.RARE).get(),
             ruinMaps.get(Rarity.EPIC).get(),
             ruinMaps.get(Rarity.LEGENDARY).get()

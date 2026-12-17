@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:item/filled_map",
+  "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "hbs_ruinmap:item/ruin_map_legendary"
   }

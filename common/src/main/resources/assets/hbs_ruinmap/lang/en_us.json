@@ -11,7 +11,7 @@
   "item.hbs_ruinmap.ruin_map_epic": "Ruin Map (Epic)",
   "item.hbs_ruinmap.ruin_map_legendary": "Ruin Map (Legendary)",
 
-  "item.hbs_ruinmap.unwrapped_ruin_map.desc": "Use to chart a distant ruin",
+  "item.hbs_ruinmap.ruin_map.desc": "Use to chart a distant ruin",
   "item.hbs_ruinmap.ruin_map.structure": "Marks: %s",
   "item.hbs_ruinmap.ruin_map.target": "Target: %s, %s",
 
