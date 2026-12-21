@@ -218,10 +218,8 @@ public class ModConfig {
             }
 
             ResourceLocation loc = parsed.structure();
-            Structure s = HBUtil.LevelUtil.getStructure(loc);
-            if (s == null) {
-                LoggerProject.logWarning("013007", "Structure " + loc + "not found skipping");
-                continue;
+            if (HBUtil.LevelUtil.getStructure(loc) == null) {
+                LoggerProject.logWarning("013007", "Structure " + loc + " is not registered, keeping it as a pseudo structure target");
             }
 
             int icon = EasyMapsAPI.ruinIcon(rarity);
